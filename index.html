@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SharePoint Tiles</title>
+
+  <!-- Google Font: Open Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: 'Open Sans', sans-serif;
+      background: #f5f7fa;
+    }
+
+    .tile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .tile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      border-radius: 16px;
+      background: #ffffff;
+      color: #333;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tile:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    }
+
+    .icon-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #99bda3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .icon-circle img {
+      width: 28px;  /* scale icons to fit neatly inside the circle */
+      height: 28px;
+      filter: brightness(0) invert(1); /* forces icons to appear white */
+    }
+
+    .tile span {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tile-grid">
+
+    <!-- Unlock Tile -->
+    <a href="https://example.com/unlock" class="tile">
+      <div class="icon-circle">
+        <img src="https://cdn-icons-png.flaticon.com/512/8300/8300875.png" alt="Unlock Icon">
+      </div>
+      <span>Access</span>
+    </a>
+
+    <!-- Car Tile -->
+    <a href="https://example.com/car" class="tile">
+      <div class="icon-circle">
+        <img src="https://cdn-icons-png.flaticon.com/512/13319/13319937.png" alt="Car Icon">
+      </div>
+      <span>Parking</span>
+    </a>
+
+  </div>
+
+</body>
+</html>
